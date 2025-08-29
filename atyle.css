@@ -1,0 +1,71 @@
+
+@import url('https://fonts.googleapis.com/css2?family=Creepster&family=Roboto+Mono:wght@400;700&display=swap');
+
+body {
+    background-color: #1a1a1a;
+    color: #f0f0f0;
+    font-family: 'Roboto Mono', monospace;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    min-height: 100vh;
+    margin: 0;
+    text-align: center;
+}
+
+.container {
+    max-width: 800px;
+    padding: 20px;
+    background-color: #222;
+    border: 2px solid #555;
+    box-shadow: 0 0 20px rgba(0, 0, 0, 0.5);
+    border-radius: 10px;
+}
+
+#titulo-jogo {
+    font-family: 'Creepster', cursive;
+    color: #ff4500;
+    font-size: 3em;
+    text-shadow: 2px 2px 5px rgba(0, 0, 0, 0.8);
+    animation: pulse-glow 2s infinite;
+}
+
+@keyframes pulse-glow {
+    0% {
+        text-shadow: 2px 2px 5px rgba(0, 0, 0, 0.8);
+    }
+    50% {
+        text-shadow: 2px 2px 10px rgba(255, 69, 0, 0.8), 0 0 10px rgba(255, 69, 0, 0.5);
+    }
+    100% {
+        text-shadow: 2px 2px 5px rgba(0, 0, 0, 0.8);
+    }
+}
+
+.game-area {
+    margin-top: 20px;
+}
+
+#texto-historia {
+    font-size: 1.1em;
+    line-height: 1.6;
+    margin-bottom: 20px;
+}
+
+#botoes-escolha button {
+    background-color: #333;
+    color: #ff4500;
+    border: 1px solid #ff4500;
+    padding: 10px 20px;
+    margin: 5px;
+    font-family: 'Roboto Mono', monospace;
+    font-size: 1em;
+    cursor: pointer;
+    transition: all 0.3s ease;
+}
+
+#botoes-escolha button:hover {
+    background-color: #ff4500;
+    color: #1a1a1a;
+    box-shadow: 0 0 15px rgba(255, 69, 0, 0.8);
+}
